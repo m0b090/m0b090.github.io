@@ -1,0 +1,187 @@
+
+/*
+    Michael Burch
+    CS 499 - Computer Science Capstone
+    Southern New Hampshire University
+
+    Developed using Visual Studio Code.
+    Custom CSS stylesheet for ePortfolio.
+*/
+
+/* Overall page appearance */
+body {
+    margin: 0;
+    background-color: #0d1117;
+    color: #c9d1d9;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+/* Smooth scrolling between sections */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navigation bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px 5%;
+    background-color: #161b22;
+    border-bottom: 1px solid #30363d;
+}
+
+/* Terminal-inspired username */
+.logo {
+    color: #7ee787;
+    font-family: Consolas, monospace;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Navigation links */
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #8b949e;
+}
+
+/* General link appearance */
+a {
+    color: #7ee787;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Keep content centered and readable */
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 25px;
+}
+
+/* Introduction section */
+header {
+    padding: 45px 0;
+    border-bottom: 1px solid #30363d;
+}
+
+.greeting {
+    color: #7ee787;
+    font-family: Consolas, monospace;
+}
+
+h1 {
+    color: #e6edf3;
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+.subtitle {
+    color: #8b949e;
+    font-size: 18px;
+}
+
+/* Section spacing */
+section {
+    margin-top: 45px;
+}
+
+/* Section headings */
+h2 {
+    color: #7ee787;
+    font-family: Consolas, monospace;
+    font-size: 24px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #30363d;
+}
+
+/* Individual project cards */
+.project {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 20px;
+    transition: border-color 0.2s;
+}
+
+/* Highlight project cards when hovered over */
+.project:hover {
+    border-color: #7ee787;
+}
+
+.project h3 {
+    color: #e6edf3;
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+/* Enhancement category */
+.category {
+    color: #8b949e;
+    font-size: 14px;
+}
+
+/* Programming language labels */
+.language {
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.java {
+    color: #e3b341;
+}
+
+.cpp {
+    color: #a78bfa;
+}
+
+.python {
+    color: #58a6ff;
+}
+
+/* Page footer */
+footer {
+    text-align: center;
+    color: #8b949e;
+    border-top: 1px solid #30363d;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* Adjust layout for smaller screens */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    .project {
+        padding: 18px;
+    }
+}
